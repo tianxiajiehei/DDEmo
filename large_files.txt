@@ -1,5 +1,0 @@
-./.git/lfs/objects/5a/14/5a14ecec8853050a6c3f6e4d1ec0fadd26a441de29c560b2bf933d2f174f98f2
-./.git/lfs/objects/a1/c0/a1c038399b98788fc488cddfa4210a19d160dcdd3731c6385e1bb7ce3d63bb88
-./.git/objects/pack/pack-3deabad2f4c8497bdbf6c5fe1dda1a9632f8c15d.pack
-./Library/PlayerDataCache/Win64/Data/resources.assets.resS
-./Library/PlayerDataCache/Win64/Data/sharedassets0.assets.resS
